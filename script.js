@@ -39,3 +39,63 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 });
+
+/**
+ * =========================================================================
+ * SECTION 2: ABOUT FOUNDER - Rapid Rolling Count-Up Performance Engine
+ * =========================================================================
+ */
+document.addEventListener('DOMContentLoaded', () => {
+    const statNumbers = document.querySelectorAll('.stat-number');
+    
+    const animateCount = (element) => {
+        const target = +element.getAttribute('data-target');
+        const duration = 1200; // ⚡ Duration of counting sequence in milliseconds
+        const startTime = performance.now();
+        
+        const updateNumber = (currentTime) => {
+            const elapsedTime = currentTime - startTime;
+            const progress = Math.min(elapsedTime / duration, 1);
+            
+            // Linear progress mapping to calculate current value frame
+            const currentValue = Math.floor(progress * target);
+            
+            element.textContent = `${currentValue}+`;
+            
+            if (progress < 1) {
+                requestAnimationFrame(updateNumber);
+            } else {
+                element.textContent = `${target}+`; // Absolute hard cap precision anchor
+            }
+        };
+        
+        requestAnimationFrame(updateNumber);
+    };
+
+    // Trigger animations safely when user navigates window viewport downward
+    const statsObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                animateCount(entry.target);
+                observer.unobserve(entry.target); // Unbind context loops once completed
+            }
+        });
+    }, {
+        threshold: 0.2 // Fires quickly when 20% of element volume intersects viewport
+    });
+
+    statNumbers.forEach(num => statsObserver.observe(num));
+});
+/**
+ * =========================================================================
+ * SECTION 3: WHERE WE INVEST - Event Handlers
+ * =========================================================================
+ */
+document.addEventListener('DOMContentLoaded', () => {
+    // Basic structural query logging verification that section loaded perfectly
+    const investCards = document.querySelectorAll('.grid-card');
+    
+    if (investCards.length > 0) {
+        // Ready for attaching micro-interactions or details expansion handling down the road
+    }
+});
