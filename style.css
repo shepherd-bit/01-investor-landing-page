@@ -787,3 +787,110 @@ body {
         padding: 4rem 1.25rem;
     }
 }
+/* =========================================================================
+   SECTION 4: TRUSTED GUIDANCE CTA BANNER
+   ========================================================================= */
+.guidance-cta-section {
+    position: relative;
+    min-height: 500px;
+    height: 60vh;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background-color: #021a30;
+}
+
+.guidance-bg-wrapper {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+}
+
+.guidance-bg-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center right; /* Ensures the advisor stays visible on desktop sizing */
+}
+
+/* Linear overlay covering left-to-right to hold clear high-contrast text formatting */
+.guidance-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to right, rgba(2, 26, 48, 0.95) 0%, rgba(2, 26, 48, 0.7) 45%, transparent 100%);
+    z-index: 2;
+}
+
+.guidance-container {
+    position: relative;
+    z-index: 3;
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 4rem 2rem;
+}
+
+.guidance-content {
+    max-width: 550px;
+    color: #ffffff;
+}
+
+.guidance-title {
+    font-size: clamp(2.2rem, 4vw, 3.5rem); /* Dynamically shrinks size smoothly on mobile layouts */
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 1.8rem;
+    letter-spacing: -0.02em;
+}
+
+.guidance-desc {
+    font-size: clamp(0.95rem, 1.1vw, 1.05rem);
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.85);
+    margin-bottom: 2.5rem;
+}
+
+.guidance-actions {
+    display: inline-block;
+}
+
+/* =========================================================================
+   Section 4 Responsive Breakpoints
+   ========================================================================= */
+@media (max-width: 768px) {
+    .guidance-cta-section {
+        height: auto;
+        min-height: auto;
+        padding: 5rem 0;
+    }
+
+    /* Fallback overlay adjustment for stacked layouts */
+    .guidance-overlay {
+        background: rgba(2, 26, 48, 0.85);
+    }
+
+    .guidance-container {
+        padding: 2rem 1.5rem;
+        text-align: center;
+    }
+
+    .guidance-content {
+        max-width: 100%;
+        margin: 0 auto;
+    }
+
+    .guidance-title br {
+        display: none; /* Allows natural wrapping without premature breaks on small screens */
+    }
+
+    .guidance-actions {
+        width: 100%;
+        max-width: 320px;
+        margin: 0 auto;
+    }
+
+    .guidance-actions .btn-primary {
+        width: 100%;
+        justify-content: center;
+    }
+}
