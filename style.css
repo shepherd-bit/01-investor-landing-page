@@ -894,3 +894,166 @@ body {
         justify-content: center;
     }
 }
+/* =========================================================================
+   SECTION 5: OUR SUCCESS STORIES
+   ========================================================================= */
+.success-stories-section {
+    background-color: #ffffff;
+    padding: 6rem 2rem;
+}
+
+.stories-container {
+    max-width: 1100px; /* Constrained slightly more for that elegant, centered dashboard layout */
+    margin: 0 auto;
+}
+
+.stories-header {
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto 4.5rem auto;
+}
+
+.stories-main-title {
+    font-size: clamp(2rem, 3.5vw, 3rem);
+    font-weight: 700;
+    color: #062647;
+    margin-bottom: 1.2rem;
+    letter-spacing: -0.02em;
+}
+
+.stories-lead-text {
+    font-size: clamp(0.95rem, 1.1vw, 1.05rem);
+    color: #475569;
+    line-height: 1.6;
+}
+
+/* Vertical List Architecture */
+.stories-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+}
+
+.story-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: 1.1fr 1.3fr; /* Perfectly maps the visual proportions of Section.jpg */
+    align-items: center;
+    transition: var(--transition);
+}
+
+.story-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.04);
+}
+
+/* Image Column & Logo Overlay Box */
+.story-image-block {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    min-height: 300px;
+}
+
+.story-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.brand-logo-overlay {
+    position: absolute;
+    bottom: 2rem;
+    left: 2rem;
+    color: #ffffff;
+    font-family: var(--font-sans);
+    font-weight: 700;
+    font-size: 1.8rem;
+    letter-spacing: -0.03em;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.brand-logo-overlay .logo-icon {
+    font-size: 1.5rem;
+    color: #ffffff;
+}
+
+.brand-logo-overlay .logo-tm {
+    font-size: 0.75rem;
+    vertical-align: super;
+}
+
+/* Text Content Column Box */
+.story-content-block {
+    padding: 3rem 4rem 3rem 3.5rem;
+}
+
+.story-headline {
+    font-size: clamp(1.3rem, 2vw, 1.75rem); /* Drops sizing cleanly to avoid mobile overflows */
+    font-weight: 700;
+    color: #000000;
+    line-height: 1.35;
+    margin-bottom: 2rem;
+    letter-spacing: -0.01em;
+}
+
+.story-link {
+    color: #062647;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: var(--transition);
+}
+
+.story-link:hover {
+    color: #1e40af;
+}
+
+.story-link:hover .arrow {
+    transform: translateX(4px);
+}
+
+/* =========================================================================
+   Section 5 Responsive Breakpoints
+   ========================================================================= */
+@media (max-width: 868px) {
+    .story-card {
+        grid-template-columns: 1fr; /* Stacks the text cleanly beneath the graphics on tablets */
+    }
+
+    .story-image-block {
+        height: 260px;
+        min-height: auto;
+    }
+
+    .story-content-block {
+        padding: 2.5rem 2rem;
+    }
+    
+    .story-headline {
+        margin-bottom: 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .success-stories-section {
+        padding: 4rem 1.25rem;
+    }
+    
+    .brand-logo-overlay {
+        bottom: 1.5rem;
+        left: 1.5rem;
+        font-size: 1.4rem;
+    }
+}

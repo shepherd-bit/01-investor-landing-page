@@ -111,3 +111,14 @@ document.addEventListener('DOMContentLoaded', () => {
         // Ready for binding simple click actions or modal triggers
     }
 });
+/**
+ * =========================================================================
+ * SECTION 5: OUR SUCCESS STORIES - UI Hooks
+ * =========================================================================
+ */
+document.addEventListener('DOMContentLoaded', () => {
+    const stories = document.querySelectorAll('.story-card');
+    if (stories.length > 0) {
+        // Ready for processing infinite carousels or asynchronous case study expansions
+    }
+});
