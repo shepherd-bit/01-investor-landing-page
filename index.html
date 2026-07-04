@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Investor Landing Page</title>
+    <!-- Inter Font for modern tech/finance look -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- =========================================================================
+         SECTION 1: HERO
+         ========================================================================= -->
+    <header class="hero-section">
+        <!-- Navigation Bar -->
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="#" class="logo">
+                    <!-- Placeholder SVG for the infinity/chain logo -->
+                    <svg width="40" height="20" viewBox="0 0 40 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M10 5C7.23858 5 5 7.23858 5 10C5 12.7614 7.23858 15 10 15C12.7614 15 15 12.7614 15 10M30 15C32.7614 15 35 12.7614 35 10C35 7.23858 32.7614 5 30 5C27.23858 5 25 7.23858 25 10" stroke="white" stroke-width="3" stroke-linecap="round"/>
+                        <path d="M13 12L27 8" stroke="white" stroke-width="3"/>
+                    </svg>
+                </a>
+                
+                <!-- Desktop Navigation Links -->
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#" class="active">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Case Studies</a></li>
+                </ul>
+
+                <div class="nav-actions">
+                    <a href="#" class="btn-outline text-white hide-mobile">
+                        Book a call 
+                        <span class="arrow">&rarr;</span>
+                    </a>
+                    <!-- Mobile Hamburger Menu Button -->
+                    <button class="menu-toggle" id="menuToggle" aria-label="Toggle Navigation">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Hero Content Split Container -->
+        <div class="hero-container">
+            <!-- Left Side: Text and CTA Elements -->
+            <div class="hero-left">
+                <div class="badge">Financial Freedom Starts Here</div>
+                
+                <h1 class="hero-title">
+                    Secure Your <br>
+                    Financial Future <br>
+                    with Confidence
+                </h1>
+                
+                <p class="hero-subtitle">
+                    We empower individuals, families, and businesses with tailored financial strategies that grow wealth.
+                </p>
+                
+                <div class="hero-actions">
+                    <a href="#" class="btn-primary">
+                        Request Consultation 
+                        <span class="arrow">&rarr;</span>
+                    </a>
+                    <a href="#" class="btn-secondary">View portfolio</a>
+                </div>
+                
+                <!-- Social Proof / Trust Element -->
+                <div class="hero-trust">
+                    <div class="avatar-group">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="User" class="avatar">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="User" class="avatar">
+                        <img src="https://randomuser.me/api/portraits/men/46.jpg" alt="User" class="avatar">
+                        <img src="https://randomuser.me/api/portraits/women/12.jpg" alt="User" class="avatar">
+                    </div>
+                    <div class="trust-text">
+                        <span class="trust-count">Trusted by 125k+</span>
+                        <span class="trust-label">Satisfied Customers</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Side: Image Canvas Layout -->
+            <div class="hero-right">
+                <div class="image-wrapper">
+                    <!-- Placeholder image matching the visual composition of Frame 117.jpg -->
+                    <img src="images/cross-arms-hero.png" alt="Investor Executive Portrait" class="hero-img">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    
+    <script src="script.js"></script>
+</body>
+</html>
