@@ -1,6 +1,6 @@
 # 01-investor-landing-page
 
-![Preview](./images/preview.png)
+![Preview](./images/preview.PNG)
 
 A clean, modern, and fully responsive investor landing page designed to showcase financial opportunities and capture interest.
 
