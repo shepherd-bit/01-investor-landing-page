@@ -1057,3 +1057,198 @@ body {
         font-size: 1.4rem;
     }
 }
+/* =========================================================================
+   SECTION 6: AS SEEN IN
+   ========================================================================= */
+.as-seen-section {
+    background-color: #031e3b; /* Deep corporate dark blue from the reference canvas layout */
+    padding: 6.5rem 2rem;
+    text-align: center;
+}
+
+.seen-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.seen-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #ffffff;
+    letter-spacing: 0.05em;
+    margin-bottom: 2rem;
+    text-transform: capitalize;
+}
+
+.seen-quote {
+    font-family: var(--font-sans);
+    font-size: clamp(1.4rem, 3.2vw, 2.6rem); /* Smoothly shrinks the headline down for mobile devices */
+    font-weight: 500;
+    color: #e58a00; /* Distinctive bright orange accent color matching Section 6.png */
+    line-height: 1.35;
+    max-width: 850px;
+    margin: 0 auto;
+    letter-spacing: -0.01em;
+}
+
+/* =========================================================================
+   Section 6 Responsive Breakpoints
+   ========================================================================= */
+@media (max-width: 768px) {
+    .as-seen-section {
+        padding: 5rem 1.25rem;
+    }
+    
+    .seen-title {
+        margin-bottom: 1.5rem;
+        font-size: 1.1rem;
+    }
+}
+/* =========================================================================
+   SECTION 7: FOOTER
+   ========================================================================= */
+.main-footer {
+    background-color: #ffffff;
+    padding: 5rem 2rem 3rem 2rem;
+    border-top: 1px solid #f1f5f9;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Four Column Responsive Grid Layout Structure */
+.footer-top-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.9fr 0.9fr 0.9fr;
+    gap: 3rem;
+    padding-bottom: 4rem;
+}
+
+.brand-summary {
+    padding-right: 2rem;
+}
+
+.footer-logo {
+    margin-bottom: 1.8rem;
+    display: flex;
+    align-items: center;
+}
+
+.brand-desc {
+    font-size: 0.95rem;
+    color: #475569;
+    line-height: 1.6;
+}
+
+.column-title {
+    font-size: 1rem;
+    font-weight: 500;
+    color: #94a3b8; /* Muted slate gray headings matching Section.png */
+    margin-bottom: 1.8rem;
+    letter-spacing: 0.02em;
+}
+
+.footer-links-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.footer-link {
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #000000; /* Dark black link text profile labels */
+    transition: var(--transition);
+}
+
+.footer-link:hover {
+    color: #2563eb;
+}
+
+/* Distinct Blue Focus Highlight Variant for the Home Link Label */
+.footer-link.active-link {
+    color: #2563eb;
+}
+
+/* Bottom Copyright Bar Architecture */
+.footer-bottom-bar {
+    border-top: 1px solid #f1f5f9;
+    padding-top: 2.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.copyright-text {
+    font-size: 0.9rem;
+    color: #0f172a;
+    font-weight: 500;
+}
+
+.social-icon-strip {
+    display: flex;
+    gap: 0.75rem;
+    align-items: center;
+}
+
+/* Circular Icon Button Frames */
+.social-circle-btn {
+    width: 32px;
+    height: 32px;
+    border: 1px solid #e2e8f0;
+    border-radius: 50%;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    color: #0f172a;
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.social-circle-btn:hover {
+    background-color: #0f172a;
+    color: #ffffff;
+    border-color: #0f172a;
+}
+
+/* =========================================================================
+   Section 7 Responsive Adaptations
+   ========================================================================= */
+@media (max-width: 968px) {
+    .footer-top-grid {
+        grid-template-columns: repeat(2, 1fr); /* Collapses down neatly into matching twin grids */
+        gap: 2.5rem;
+    }
+    
+    .brand-summary {
+        padding-right: 0;
+        grid-column: span 2; /* Spans across the full width row context on small screens */
+    }
+}
+
+@media (max-width: 540px) {
+    .footer-top-grid {
+        grid-template-columns: 1fr; /* Stacks column grids directly vertically */
+        gap: 2rem;
+    }
+    
+    .brand-summary {
+        grid-column: span 1;
+    }
+
+    .footer-bottom-bar {
+        flex-direction: column;
+        gap: 1.5rem;
+        text-align: center;
+    }
+}
